@@ -1,2 +1,1 @@
-# deluxemenus-config-web-editor
-A online config editor and users can make menu as simple. 
+**Live:** https://www.wellsetups.com/deluxemenus-config-editor
